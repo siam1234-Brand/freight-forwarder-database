@@ -1,67 +1,40 @@
-# 🚚 Freight Forwarder Management System (FFMS)
+<div align="center">
 
-Welcome to the **Freight Forwarder Management System (FFMS)** repository! This system is designed to automate logistics operations, including shipment management, customer tracking, and payment processing, using modern technologies.
+# Freight Forwarder Management System
 
-## <img width="30" height="20" alt="image" src="https://github.com/user-attachments/assets/a0a0e969-3d80-4199-aebf-bbc9b417f12e" />American International University–Bangladesh (AIUB)
-**Department:** Computer Science  
-**Course:** CSC2108 – Introduction to Database  
-**Semester:** Fall 2024–2025  
-**Section:** D  
+Relational database design for a logistics company, from case study to tested queries
 
+<img alt="Oracle" src="https://img.shields.io/badge/Oracle_10g-C74634?style=flat-square"> <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square">
 
-For More detailes And images refer to the [**Project Report**]([/DATA_BASE_PROJECT_REPORT.pdf](https://github.com/siam1234-Brand/DATA-BASE_PROJECT/blob/b84ff7f185d35186514cfb7ffa442e83f8a7b085/DATA%20BASE_PROJECT_REPORT.pdf)) included in this repository.
+</div>
 
+## Overview
 
-## Supervised by:
-- **Syed Nafiul Shefat**  
-  lecturer, Faculty, Department of Computer Science  
-  Email: [nafiul.shefat@aiub.edu](mailto:nafiul.shefat@aiub.edu)  
-  American International University–Bangladesh (AIUB)
+A freight forwarder has to keep customers, sellers, carriers, shipments, costs and payments consistent. This project designs a database for that work, normalizes it, builds it in Oracle 10g and tests it with queries.
 
-## Developed by:
-- **Mohammad Ali Masud**  
-  Email: [23-51676-2@student.aiub.edu](mailto:23-51676-2@student.aiub.edu)
-  
-- **Md. Mahabubur Rahaman Siam**  
-  Email: [23-51706-2@student.aiub.edu](mailto:23-51706-2@student.aiub.edu)
-  
-- **Shakila Sultana Eshita**  
-  Email: [23-51719-2@student.aiub.edu](mailto:23-51719-2@student.aiub.edu)
+## What the report covers
 
-- **Tawafiqur Rahman Mahir**  
-  Email: [23-51687-2@student.aiub.edu](mailto:23-51687-2@student.aiub.edu)
+| Step | Contents |
+|---|---|
+| 1. Case study | How the business works and which rules the data must follow |
+| 2. ER diagram | Entities and relationships |
+| 3. Normalization | Tables brought to third normal form |
+| 4. Implementation | Table creation and sample data |
+| 5. Query tests | Joins, simple and complex views, and other queries |
+| 6. Connection | Connecting the database to an application |
+
+Read the full [project report (PDF)](./DATA%20BASE_PROJECT_REPORT.pdf). It contains all SQL statements.
+
+## Team
+
+Mohammad Ali Masud, Md. Mahabubur Rahaman Siam, Shakila Sultana Eshita and Tawafiqur Rahman Mahir, supervised by Syed Nafiul Shefat.
+
+CSC2108 Introduction to Database, American International University-Bangladesh (AIUB), Fall 2024-25.
 
 ---
 
-## 📄 Project Report
+<div align="center">
 
-For a detailed understanding of the system, please read the [**Project Report PDF**](./DATA%20BASE_PROJECT_REPORT.pdf). It includes:
-- 🏗️ **The system's architecture**
-- 📝 **Case study**
-- 🖼️ **ER diagrams**
-- 🔄 **Normalization steps**
-- 🗂️ **Table creation and data insertion processes**
-- 🔍 **Query examples**
+<a href="https://github.com/siam1234-Brand">Md. Mahabubur Rahaman Siam</a> | <a href="https://www.linkedin.com/in/md-mahabubur-rahaman-siam-47a283380">LinkedIn</a>
 
-The report provides all the necessary information to fully understand how the project works, its database design, and the system's functionalities.
-
-## ⚙️ Project Setup
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/your-repository.git
-  Navigate to the project directory
-  
-    cd your-repository
-
-
-2. Follow the instructions in the report for setting up the database and running the project.
-
-## 🛠️ Technologies Used
-
-Database: Oracle 10g , My SQL
-
-Backend: Java
-
-## 📜 License
-This project is developed for educational purposes under AIUB. Feel free to fork and modify for your own learning and experimentation. All rights reserved © INTRODUCTION TO DATABASE [D]_Project Team.
+</div>
